@@ -101,7 +101,7 @@ Managing inventory across a central warehouse and a fleet of mobile sales vans i
    ```
 3. Run the application:
    ```bash
-   java -jar dist/Project3.jar
+   java -jar "dist/Project 3.jar"
    ```
 
 ### Initial Setup
